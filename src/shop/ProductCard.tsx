@@ -22,7 +22,6 @@ export default function ProductCard({ producto: p, oculto }: { producto: Product
       <article>
         <div className="pcard__img">
           <ImageSlot id={`producto-${p.slug}-1`} alt={altProducto(p.name, 1)} tone={tonoDe(p)} ratio="4 / 5" sizes="(min-width: 64rem) 260px, (min-width: 48rem) 30vw, 50vw" />
-          {p.badge && <span className="pcard__badge">{p.badge}</span>}
         </div>
         <div className="pcard__cuerpo">
           <p className="pcard__cat">{p.category}</p>

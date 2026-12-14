@@ -138,7 +138,7 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
 .slot--cuadro { border-radius: 1.5rem; }
 .slot img { position: relative; width: 100%; height: 100%; object-fit: cover; }
 /* Foto real: mientras carga se ve la miniatura desenfocada (.slot__blur); al cargar, fundido a la foto. */
-.slot__blur { position: absolute; inset: -8%; background-size: cover; background-position: center; filter: blur(14px); }
+.slot__blur { position: absolute; inset: 0; background-size: cover; background-position: center; } /* la miniatura ya es diminuta: al ampliarla se ve borrosa sin filter (que pesa en móviles) */
 .slot img.slot__foto { opacity: 0; }
 .slot img.slot__foto.is-cargada { opacity: 1; animation: slot-in 0.8s var(--ease); }
 @keyframes slot-in { from { opacity: 0; } }
@@ -159,8 +159,7 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
   transition: background 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }
 .nav--solid {
-  background: rgb(247 240 230 / 0.94);
-  backdrop-filter: blur(10px);
+  background: rgb(247 240 230 / 0.97);
   box-shadow: 0 1px 0 rgb(59 34 48 / 0.08);
 }
 .nav__bar {
@@ -234,19 +233,19 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
 .hero {
   position: relative;
   isolation: isolate;
-  min-height: 100svh;
   display: flex;
-  align-items: flex-end; /* en móvil el texto va abajo y deja ver la foto arriba */
-  padding-block: calc(var(--nav-h) + var(--s-4)) var(--s-5);
+  --hero-foto: min(56svh, 30rem); /* móvil: alto de la foto; el texto empieza justo debajo */
+  align-items: flex-end;
+  padding-block: var(--hero-foto) var(--s-5);
   overflow: clip; /* la foto sobresale por arriba y abajo para el parallax */
 }
-.hero__fondo { position: absolute; inset: -6% 0 auto; height: 64%; z-index: -2; } /* móvil: foto arriba y texto debajo */
+.hero__fondo { position: absolute; inset: -3rem 0 auto; height: calc(var(--hero-foto) + 5rem); z-index: -2; } /* móvil: foto arriba y texto debajo */
 .hero__fondo .slot { position: absolute; inset: 0; height: 100%; border-radius: 0; aspect-ratio: auto !important; /* gana al aspect-ratio en línea de ImageSlot */ }
 .hero__fondo::after { /* velo: en móvil cubre todo el texto; en escritorio se aclara hacia la derecha */
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgb(247 240 230 / 0.55) 0%, rgb(247 240 230 / 0) 22%, rgb(247 240 230 / 0) 55%, var(--crema) 100%);
+  background: linear-gradient(180deg, rgb(247 240 230 / 0.55) 0%, rgb(247 240 230 / 0) 22%, rgb(247 240 230 / 0) 40%, var(--crema) 80%);
 }
 .hero::after { /* fundido inferior hacia la siguiente sección */
   content: '';
@@ -299,7 +298,7 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
 }
 .hero > .sello { display: none; left: auto; right: clamp(1rem, 5vw, 4rem); bottom: 3rem; }
 @media (min-width: 56rem) {
-  .hero { align-items: center; }
+  .hero { min-height: 100svh; align-items: center; padding-top: calc(var(--nav-h) + var(--s-4)); }
   .hero__fondo { inset: -6% 0; height: auto; }
   .hero > .sello { display: grid; }
   .hero__fondo::after { background: linear-gradient(90deg, rgb(247 240 230 / 0.55) 0%, rgb(247 240 230 / 0.4) 38%, rgb(247 240 230 / 0) 68%); }
@@ -524,8 +523,7 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
   z-index: 5;
   padding-block: var(--s-2);
   border-block: 1px solid rgb(59 34 48 / 0.12);
-  background: rgb(247 240 230 / 0.94);
-  backdrop-filter: blur(10px);
+  background: rgb(247 240 230 / 0.97);
 }
 .catalogo__controles { display: grid; gap: var(--s-2); }
 .chips {
@@ -605,22 +603,6 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
   pointer-events: none;
 }
 .pcard .slot > * { transition: transform 0.9s var(--ease); }
-.pcard__badge {
-  position: absolute;
-  top: 10%;
-  left: 50%;
-  z-index: 1;
-  translate: -50% 0;
-  padding: 0.3rem 0.85rem;
-  border-radius: 999px;
-  background: var(--crema);
-  color: var(--ciruela);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
 .pcard__cuerpo { display: flex; flex: 1; flex-direction: column; padding-top: var(--s-2); }
 .pcard__cat { font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronce-texto); }
 .pcard h3 { margin-top: 0.25rem; font-size: 1.4rem; line-height: 1.15; }
@@ -664,8 +646,6 @@ html.pagina-bloqueada { overflow: hidden; }
   position: absolute;
   inset: 0;
   background: rgb(59 34 48 / 0.5);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
 }
 .ficha__ventana { position: relative; width: 100%; height: 100%; }
 .ficha__bg { position: absolute; inset: 0; background: var(--crema); }
@@ -740,17 +720,6 @@ html.pagina-bloqueada { overflow: hidden; }
 
 /* Información */
 .ficha__info h2 { font-size: clamp(2.25rem, 5vw, 3.5rem); }
-.ficha__badge {
-  display: inline-block;
-  margin-top: var(--s-1);
-  padding: 0.25rem 0.8rem;
-  border-radius: 999px;
-  background: var(--rosa);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
 .ficha__precio { display: flex; align-items: baseline; gap: 0.75rem; margin-top: var(--s-2); font-family: var(--f-titulo); font-size: 2rem; }
 .ficha__precio s { font-family: var(--f-texto); font-size: 1rem; opacity: 0.72; }
 .ficha__disp { display: flex; align-items: center; gap: 0.5rem; margin-top: var(--s-1); font-size: 0.875rem; letter-spacing: 0.06em; }
@@ -890,7 +859,7 @@ html.pagina-bloqueada { overflow: hidden; }
 
 /* Carrito: cajón lateral */
 .cajon { position: fixed; inset: 0; z-index: 125; }
-.cajon__fondo { position: absolute; inset: 0; background: rgb(59 34 48 / 0.45); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.cajon__fondo { position: absolute; inset: 0; background: rgb(59 34 48 / 0.45); }
 .cajon__panel {
   position: absolute;
   inset: 0 0 0 auto;
@@ -944,3 +913,10 @@ html.pagina-bloqueada { overflow: hidden; }
 }
 
 #main:focus { outline: none; }
+
+/* Desenfoque de fondo solo en pantallas grandes: en móvil hace ir a tirones el scroll */
+@media (min-width: 56rem) and (hover: hover) {
+  .nav--solid, .catalogo__barra { backdrop-filter: blur(10px); }
+  .ficha__fondo { backdrop-filter: blur(14px); }
+  .cajon__fondo { backdrop-filter: blur(8px); }
+}

@@ -22,7 +22,6 @@ export interface Producto {
   /** Opción a elegir: tamaño o tono. */
   variants?: { label: string; options: string[] }
   availability: 'En stock' | 'Bajo pedido' | 'Agotado'
-  badge?: 'Novedad' | 'Más vendido'
 }
 
 // El orden de esta lista es el orden "Destacados".
@@ -38,7 +37,6 @@ export const productos: Producto[] = [
     features: ['Característica del producto (por confirmar)', 'Otra característica (por confirmar)'], // TODO
     specs: { Formato: 'Por confirmar', Contenido: 'Por confirmar', Uso: 'Por confirmar' }, // TODO
     availability: 'En stock',
-    badge: 'Más vendido',
   },
   {
     id: 'crema-facial',
@@ -65,7 +63,6 @@ export const productos: Producto[] = [
     specs: { Formato: 'Por confirmar', Contenido: 'Por confirmar', Uso: 'Por confirmar' }, // TODO
     variants: { label: 'Tamaño', options: ['Pequeño', 'Grande'] }, // TODO: opciones de ejemplo
     availability: 'En stock',
-    badge: 'Novedad',
   },
   {
     id: 'exfoliante-corporal',
@@ -90,7 +87,6 @@ export const productos: Producto[] = [
     features: ['Característica del producto (por confirmar)', 'Otra característica (por confirmar)'], // TODO
     specs: { Formato: 'Por confirmar', Contenido: 'Por confirmar', Uso: 'Por confirmar' }, // TODO
     availability: 'En stock',
-    badge: 'Más vendido',
   },
   {
     id: 'esmalte-unas',
@@ -117,7 +113,6 @@ export const productos: Producto[] = [
     specs: { Formato: 'Por confirmar', Contenido: 'Por confirmar', Uso: 'Por confirmar' }, // TODO
     variants: { label: 'Tono', options: ['Rosa', 'Terracota', 'Ciruela'] }, // TODO: opciones de ejemplo
     availability: 'Bajo pedido',
-    badge: 'Novedad',
   },
   {
     id: 'rubor-crema',

@@ -13,9 +13,9 @@ export default function Espacio() {
   useGSAP(
     () => {
       const mm = gsap.matchMedia()
-      mm.add('(prefers-reduced-motion: no-preference)', () => {
+      // Escritorio: el clip-path se abre de abajo arriba y la foto se mueve (parallax) dentro del arco.
+      mm.add('(min-width: 56rem) and (prefers-reduced-motion: no-preference)', () => {
         gsap.utils.toArray<HTMLElement>('.espacio__item').forEach((item) => {
-          // Revelado: el clip-path se abre de abajo arriba.
           gsap.fromTo(
             item,
             { clipPath: 'inset(100% 0% 0% 0%)' },
@@ -27,7 +27,6 @@ export default function Espacio() {
               scrollTrigger: { trigger: item, start: 'top 85%', once: true },
             },
           )
-          // Parallax interno: la foto (o el placeholder) se mueve dentro del arco.
           const interior = item.querySelector('.slot > img, .slot__blob')
           if (interior)
             gsap.fromTo(
@@ -40,6 +39,19 @@ export default function Espacio() {
                 scrollTrigger: { trigger: item, start: 'top bottom', end: 'bottom top', scrub: true },
               },
             )
+        })
+      })
+      // Móvil: solo fundido y subida (opacidad + transform): animar clip-path o hacer parallax con scroll táctil va a tirones.
+      mm.add('(max-width: 55.99rem) and (prefers-reduced-motion: no-preference)', () => {
+        gsap.utils.toArray<HTMLElement>('.espacio__item').forEach((item) => {
+          gsap.from(item, {
+            autoAlpha: 0,
+            y: 40,
+            duration: 0.9,
+            ease: 'power3.out',
+            clearProps: 'opacity,visibility,transform',
+            scrollTrigger: { trigger: item, start: 'top 90%', once: true },
+          })
         })
       })
     },

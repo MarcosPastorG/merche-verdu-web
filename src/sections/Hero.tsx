@@ -46,10 +46,11 @@ export default function Hero({ listo }: { listo: boolean }) {
 
         gsap.to('.sello__texto', { rotation: 360, duration: 24, ease: 'none', repeat: -1 })
 
-        // Parallax: la foto de fondo baja más despacio que el texto.
-        gsap.to('.hero__fondo', { yPercent: 5, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: true } })
-
         return () => { entrar.current = null }
+      })
+      // Parallax: la foto de fondo baja más despacio que el texto. Solo en pantallas grandes: en móvil, con el scroll táctil, va a tirones.
+      mm.add('(min-width: 56rem) and (prefers-reduced-motion: no-preference)', () => {
+        gsap.to('.hero__fondo', { yPercent: 5, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: true } })
       })
     },
     { scope: root },

@@ -46,7 +46,6 @@ export default function FichaContenido({ p }: { p: Producto }) {
         <div className="ficha__info">
           <p className="eyebrow">{p.category}</p>
           <h2 id="ficha-t">{p.name}</h2>
-          {p.badge && <p className="ficha__badge">{p.badge}</p>}
           <p className="ficha__precio">
             {p.oldPrice && <s><span className="sr-only">Precio anterior: </span>{formatoPrecio(p.oldPrice)}</s>}
             <span><span className="sr-only">Precio: </span>{formatoPrecio(p.price)}</span>

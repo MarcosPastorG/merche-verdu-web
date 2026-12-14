@@ -76,7 +76,7 @@ export default function Tienda() {
             return gsap.from(self.lines, { yPercent: 110, duration: 1.2, stagger: 0.12, ease: 'power4.out', onComplete: () => { hecho = true } })
           },
         })
-        gsap.from('.tienda-hero .eyebrow, .tienda-hero .lead', { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.15, delay: 0.3, ease: 'power3.out' })
+        gsap.from('.tienda-hero .lead', { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.15, delay: 0.3, ease: 'power3.out' })
         gsap.from('.tienda-hero__arco', { y: 70, autoAlpha: 0, duration: 1.3, stagger: 0.18, ease: 'power4.out' })
         const st = { trigger: '.tienda-hero', start: 'top top', end: 'bottom top', scrub: true }
         gsap.to('.tienda-hero__arco:nth-child(1)', { yPercent: -8, ease: 'none', scrollTrigger: st })
@@ -145,7 +145,6 @@ export default function Tienda() {
       <section className="tienda-hero">
         <div className="container tienda-hero__grid">
           <div>
-            <p className="eyebrow">La tienda</p>
             <h1>
               Belleza para <em>llevar a casa.</em>
             </h1>
