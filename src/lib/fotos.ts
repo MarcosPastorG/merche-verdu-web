@@ -16,7 +16,7 @@ export const foto = (id?: string) => (id ? fotos[id] : undefined)
 
 /** `object-position` por hueco, para encuadrar al ver la foto real. Ej.: { hero: '50% 20%' }. Por defecto, centrada. */
 export const foco: Record<string, string> = {
-  'tratamiento-facial': '50% 100%', hero: '82% 40%', // la persona está en la parte baja de la foto
+  'tratamiento-facial': '50% 100%', hero: '70% 50%', // la persona está en la parte baja de la foto
 }
 
 /** Ids de las fotos de un producto: -1, -2, -3… hasta la primera que falte. */

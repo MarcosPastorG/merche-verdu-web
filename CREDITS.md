@@ -6,10 +6,10 @@ Los nombres de autor y los títulos se leyeron de la página de cada foto con un
 
 | Archivo (`fotos/`) | Hueco | Autor/a | Título en Pexels | URL |
 |---|---|---|---|---|
-| `hero.jpg` | Portada (fondo a pantalla completa) | Aportada por el cliente (hero_merche.png, 1536 × 1024). Parece una imagen generada, no una foto real; TODO: confirmar origen y licencia | — |
+| `hero.jpg` | Portada (fondo a pantalla completa; recorte 16:9 de la foto original) | Marine Fougère | Cozy Spa Massage Table with Candle and Decor | https://www.pexels.com/photo/cozy-spa-massage-table-with-candle-and-decor-35884499/ |
 | `espacio-1.jpg` | El centro 1 | Marine Fougère | Serene Spa Interior with Massage Table and Candle | https://www.pexels.com/photo/35884502/ |
 | `espacio-2.jpg` | El centro 2 | aiseleer | Cozy Spa Room Interior Design with Soft Lighting | https://www.pexels.com/photo/36837604/ |
-| `espacio-3.jpg` | El centro 3 | Marine Fougère | Cozy Spa Massage Table with Candle and Decor | https://www.pexels.com/photo/35884499/ |
+| `espacio-3.jpg` | El centro 3 | Alesia Kozik | Scented Candle among Towels | https://www.pexels.com/photo/scented-candle-among-towels-7795820/ |
 | `tienda-1.jpg` | Cabecera tienda 1 | Alesia Kozik | Beauty Care Glass Bottles on Brown Surface | https://www.pexels.com/photo/7795405/ |
 | `tienda-2.jpg` | Cabecera tienda 2 | Alesia Kozik | Brown Bottle and Dry Leaves on Textile | https://www.pexels.com/photo/7795794/ |
 | `tratamiento-manicura.jpg` | Manicura | Marianna Hambardzumyan | A Person With White Nail Polish | https://www.pexels.com/photo/12653042/ |

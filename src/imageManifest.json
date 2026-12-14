@@ -27,17 +27,17 @@
       "960": "/img/espacio-3-960.webp",
       "1600": "/img/espacio-3-1600.webp"
     },
-    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJQBOgCBj0ST7TwHAAP4GKvO/gMmnHfidRLz0puG8JQHtC/OyWDSpbtb7bG8oaC4/Zixu0LqafZmzVxDgGESdQ7MXJulm62WVpzbgAAA="
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAsAA4BaJbACdAYs327TrO7EFUAA/tXrn0ZKFe7rexS9o3yjZKZKPPa8ytwg+o0T0IO2H9b03HtUqyHL5BI2Phy5yE0vCHn5ddC/ZVrg/v4Zky+TerqkI0tDnTZgAAA="
   },
   "hero": {
-    "width": 1536,
-    "height": 1024,
+    "width": 2880,
+    "height": 1620,
     "srcs": {
       "480": "/img/hero-480.webp",
       "960": "/img/hero-960.webp",
-      "1536": "/img/hero-1536.webp"
+      "1600": "/img/hero-1600.webp"
     },
-    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJZgCdACTiVBSdAAA/F2zicyW67pTotXLOc1ykG/7P29EAj394U/Q54ZBOSJgY/kce5ZzfkEr3Z2i0u0AAA=="
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAkAA4BaJYgCdAEVqo7uloAA/usl6DyIQrlCSLkuH7b63bisBQlYOd+uCJ+FEZLeU1Up3im2wGvctFIoq9XlcAA="
   },
   "producto-aceite-corporal-1": {
     "width": 2000,
