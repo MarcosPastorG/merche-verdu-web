@@ -185,20 +185,6 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
   text-decoration: none;
   white-space: nowrap;
 }
-.nav__mono { /* monograma MV, el mismo del sello de la portada */
-  display: none;
-  place-items: center;
-  width: 2.25rem;
-  aspect-ratio: 1;
-  border: 1px solid var(--bronce);
-  border-radius: 50%;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: var(--bronce-texto);
-  transition: background 0.4s var(--ease), color 0.4s var(--ease);
-}
-.nav__logo:hover .nav__mono { background: var(--ciruela); border-color: var(--ciruela); color: var(--crema); }
 .nav__links { display: none; }
 .nav__links a {
   position: relative;
@@ -260,16 +246,14 @@ h1 em, h2 em { font-style: italic; color: var(--bronce-texto); }
 .nav__panel[hidden] { display: none; }
 @keyframes panel-in { from { opacity: 0; transform: translateY(-0.6rem); } }
 .nav__panel > a:not(.btn) {
-  padding: 0.85rem 0;
+  padding: 0.7rem 0;
   border-bottom: 1px solid rgb(59 34 48 / 0.1);
-  font: 400 2rem/1.1 var(--f-titulo);
+  font: 400 1.5rem/1.1 var(--f-titulo);
   text-decoration: none;
 }
 .nav__panel > a[aria-current='page'] { color: var(--bronce-texto); }
 .nav__panel .btn { margin-top: var(--s-3); }
-.nav__panel-dir { margin-top: var(--s-2); font-size: 0.875rem; letter-spacing: 0.04em; text-align: center; color: var(--bronce-texto); }
 
-@media (min-width: 40rem) { .nav__mono { display: grid; } }
 @media (min-width: 60rem) {
   .nav__links { display: flex; margin-right: var(--s-1); }
   .nav__burger, .nav__panel { display: none; }

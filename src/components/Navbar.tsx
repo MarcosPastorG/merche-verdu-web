@@ -55,8 +55,7 @@ export default function Navbar() {
     <header className={`nav${scrolled || abierto ? ' nav--solid' : ''}`}>
       <div className="nav__bar container">
         <AnchorLink className="nav__logo" hash="top" onClick={cerrar}>
-          <span className="nav__mono" aria-hidden="true">MV</span>
-          <span>{negocio.nombre}</span>
+          {negocio.nombre}
         </AnchorLink>
 
         <nav className="nav__links" aria-label="Principal">
@@ -89,7 +88,6 @@ export default function Navbar() {
         ))}
         <NavLink to="/tienda" onClick={cerrar}>Tienda</NavLink>
         <a className="btn btn--primary" {...whatsappProps()} onClick={cerrar}>Reservar cita</a>
-        <p className="nav__panel-dir">{negocio.direccion}</p>
       </nav>
     </header>
   )
