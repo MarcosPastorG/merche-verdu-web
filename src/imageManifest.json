@@ -1,0 +1,272 @@
+{
+  "espacio-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/espacio-1-480.webp",
+      "960": "/img/espacio-1-960.webp",
+      "1600": "/img/espacio-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JQBOgAyTo/sSvXcl8OAAA/VO6+Emku+VljM7MtN3XZOupfnzMUIHpv2YntyqFLVvYkMIUdRWfbZEIPt8QfiyrfAAOUR+r3cx93bKKNrgTxxsxyYjtVu9keDokfshGINtlfZ3FeoLO+PBkmmA99S9ZcBgR1SrlBn09rmQOgAA="
+  },
+  "espacio-2": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/espacio-2-480.webp",
+      "960": "/img/espacio-2-960.webp",
+      "1600": "/img/espacio-2-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYgCdAB3S5AD6y0Q8sgAA/s0GRggs9bvsml7iaI57ZjOpxQ+uRp6mQvNTNOvHKZcMJ3IQmvZnuMtBUtQVFJv1GyBXUSAAagg5X4thEjkwAB8zYV9oyhtBmbV6KnnewjIUMEMtTmaR6gAA"
+  },
+  "espacio-3": {
+    "width": 2000,
+    "height": 1333,
+    "srcs": {
+      "480": "/img/espacio-3-480.webp",
+      "960": "/img/espacio-3-960.webp",
+      "1600": "/img/espacio-3-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJQBOgCBj0ST7TwHAAP4GKvO/gMmnHfidRLz0puG8JQHtC/OyWDSpbtb7bG8oaC4/Zixu0LqafZmzVxDgGESdQ7MXJulm62WVpzbgAAA="
+  },
+  "hero": {
+    "width": 2400,
+    "height": 1600,
+    "srcs": {
+      "480": "/img/hero-480.webp",
+      "960": "/img/hero-960.webp",
+      "1600": "/img/hero-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwAgCdASoQAAsAA4BaJbACdAYsZ29SCjsphiYAAP7V659cjvt8fijL5lcuYbV/Ob7SVFQSUrIGhpg2uA+fx4kwWNkQ4xkbZob2+xwroP9Hm5LKlLU+XB+It769Fvu7lmgtNGbQAAA="
+  },
+  "producto-aceite-corporal-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/producto-aceite-corporal-1-480.webp",
+      "960": "/img/producto-aceite-corporal-1-960.webp",
+      "1600": "/img/producto-aceite-corporal-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAS4Qy3Ya+MSvADV7BPlTB6QAP5V0LXICTrTvNdxJZ+RyfCOXaxlHyUu/9ldnIdMNkPrvGln1Nc3lBYnFtamaPNLffKXv2cxygrlpR8gNGv1ZY72QGGLLuJFGn1YGZyNGJYvqCS691UnegF/3IsIsKzjwA4EbleAAAA="
+  },
+  "producto-aceite-cuticulas-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/producto-aceite-cuticulas-1-480.webp",
+      "960": "/img/producto-aceite-cuticulas-1-960.webp",
+      "1600": "/img/producto-aceite-cuticulas-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdMoMggCM7NGZLZbEmxAD+8DYGd+XKC9nwdXY7sBiCvH/qP87sKz7gfnu4WCwdhQ8OYLA8sV3lpEkYJkq2gRx7nbbl5F9POnAjX1RgKlnXeB2QxnQ8kTxUNgY4Fu4v1XHwiUk8LbZqgxTxAAAA"
+  },
+  "producto-bono-regalo-30-1": {
+    "width": 2000,
+    "height": 1333,
+    "srcs": {
+      "480": "/img/producto-bono-regalo-30-1-480.webp",
+      "960": "/img/producto-bono-regalo-30-1-960.webp",
+      "1600": "/img/producto-bono-regalo-30-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJZgCdAERHuEOkAAA/u/RsIU7S6xKaCJWyjxU1L7Ly1XNUm7N+6Ca7UAAAA=="
+  },
+  "producto-bono-regalo-50-1": {
+    "width": 2000,
+    "height": 1333,
+    "srcs": {
+      "480": "/img/producto-bono-regalo-50-1-480.webp",
+      "960": "/img/producto-bono-regalo-50-1-960.webp",
+      "1600": "/img/producto-bono-regalo-50-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAABwAQCdASoQAAsAA4BaJaACdAFAAAD+79jiVM2GXHdGZut7Bu4dbh144ZnhFIAA"
+  },
+  "producto-crema-facial-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/producto-crema-facial-1-480.webp",
+      "960": "/img/producto-crema-facial-1-960.webp",
+      "1600": "/img/producto-crema-facial-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoQABgAPu1kqk4ppaQiMAgBMB2JZAAAW+s8Ec+BtPWTVigAAP7qitSc1sqE4kbMFxXG+1n88bzcF7xMaDskflD3HhogBIMu8/G4o69H/QzyDdoA"
+  },
+  "producto-esmalte-unas-1": {
+    "width": 1536,
+    "height": 2048,
+    "srcs": {
+      "480": "/img/producto-esmalte-unas-1-480.webp",
+      "960": "/img/producto-esmalte-unas-1-960.webp",
+      "1536": "/img/producto-esmalte-unas-1-1536.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdAB6Jdc7O2FgMnaNlYAD+xcQIglmO1zsN8m2OprnCDtCSV+ZaQvzuAefHoamqhIGP+eOt9ttQGNXQiZlU3N/00Zkr3ghunypnIj2EtNgBM0ECCQlNEsN/sSLJUGSWt2QAAAA="
+  },
+  "producto-exfoliante-corporal-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/producto-exfoliante-corporal-1-480.webp",
+      "960": "/img/producto-exfoliante-corporal-1-960.webp",
+      "1600": "/img/producto-exfoliante-corporal-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdgBC2C2APhgcmWKiHJVgAA/rNp5LBQFYBHs6LkmnnIlIiKRay7NzmfdFj2oEWd8LYM7bxPJCGw0PstTZK5b/QdXt10QeqyLM0MPCMbjIJ/AC14IXJKgJIAAA=="
+  },
+  "producto-labial-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/producto-labial-1-480.webp",
+      "960": "/img/producto-labial-1-960.webp",
+      "1600": "/img/producto-labial-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoQABgAPu1orU2ppqSiMAgBMB2JZQAAW+sYNw00KngA/t5LC/OTPRYl5YIDbBOPdDhkw+2RrAMV5l5sDkQy7NXAt7e5faDfHfI/xoAA"
+  },
+  "producto-rubor-crema-1": {
+    "width": 2000,
+    "height": 2926,
+    "srcs": {
+      "480": "/img/producto-rubor-crema-1-480.webp",
+      "960": "/img/producto-rubor-crema-1-960.webp",
+      "1600": "/img/producto-rubor-crema-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAwCdASoQABcAPu1mqk4ppaOiMAgBMB2JQBdgBDvtMRQXogD+rjGJ6YLLGcmWIfwMWtFEoZ0yPncQzrkDUGPDNtOypwBujgGIHxuh0R/karLUelDrWedYzpsehAdwAAA="
+  },
+  "producto-serum-facial-1": {
+    "width": 2000,
+    "height": 3556,
+    "srcs": {
+      "480": "/img/producto-serum-facial-1-480.webp",
+      "960": "/img/producto-serum-facial-1-960.webp",
+      "1600": "/img/producto-serum-facial-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoQABwAPu1oqk6ppiQiMAgBMB2JYwABHu9rq9/5mlKNWAAA/u2YWnDuKG4K29u6o/9VaWzS3/Bru/RSa5TRqyZHinvPK9yJtgAAAA=="
+  },
+  "tienda-1": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tienda-1-480.webp",
+      "960": "/img/tienda-1-960.webp",
+      "1600": "/img/tienda-1-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABAq3RhsTBoeZc35LAAAP4H/lIdFsz7uUZoa8ziXsLh9ysF+hBKLTsCdZMRcxmqW5x36uaJTFdXOB7IynJeLuYhSkyrQyo8JM25kvezqNEd9rIM1RxNZzfm8RZ6CF+8Bmu8uIVRkAuRCE9Wur9Nz77q/8rWvgiNgAA="
+  },
+  "tienda-2": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tienda-2-480.webp",
+      "960": "/img/tienda-2-960.webp",
+      "1600": "/img/tienda-2-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgMYncwHvISaaGy6/K9tAAAP7aebZbhxtmuNHvz2YVBaXJD0NsG3XKNGGmBpPNoG9hyGiZZwXdcvgOBNJgaxfJiC0V0TrL3/xnO+YnEgkL/GkE+4/JjJTO5c3LTJePWY57MyD68FLBJiCvGxTFErkrJWaHmlRgZz5wpf9MSgAA"
+  },
+  "tratamiento-bronceado": {
+    "width": 2000,
+    "height": 1333,
+    "srcs": {
+      "480": "/img/tratamiento-bronceado-480.webp",
+      "960": "/img/tratamiento-bronceado-960.webp",
+      "1600": "/img/tratamiento-bronceado-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsAA4BaJZACdADND0Sk0/uAAP74T8/b/fvSLUn6hf70YGKuZC7x59EgRdN+U0UbIq3soM/BiCvRFtSXFD5qS/2O7liIFfAAAA=="
+  },
+  "tratamiento-cejas": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tratamiento-cejas-480.webp",
+      "960": "/img/tratamiento-cejas-960.webp",
+      "1600": "/img/tratamiento-cejas-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAQBQCdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdH8BDgbSU4vlRIEoCWFUcb6coBH4AAP7mO0KdLVi9fG3hsjkorcfh+sxhT2FVCI7BF+jcGxnB73o1v+mL5av1bpeH/M5N+AApAwIHfqXzJVcXIZM0txOX6LHOgT7oj6fecrrfB2I/u+ndQyDcxB5aFXsWwh+uTHmT14SYos15+v9zWRDqMp7kN3+ol/UAXBYe4eLLtqcDNblKAAAA"
+  },
+  "tratamiento-cera": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tratamiento-cera-480.webp",
+      "960": "/img/tratamiento-cera-960.webp",
+      "1600": "/img/tratamiento-cera-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwAwCdASoQABgAPu1Ct1apoqakGAEwHYlAE6ANTaDot1BLQxWfgAD+85HjP8fS8aiPpuL1dr3EWPtzDet+/9lNUjCbJYLQoGB3S4MyXd6MCu2ypXlXKxOodfnjKu4BJf6vjEhuNLaoUzTqKjkQO0AA"
+  },
+  "tratamiento-corporal": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tratamiento-corporal-480.webp",
+      "960": "/img/tratamiento-corporal-960.webp",
+      "1600": "/img/tratamiento-corporal-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoQABgALrV2u12jqampiYC0SgCdMoR3AFT0e6rXD9dw3vcAAP73fL8JYfeWsCkc8+HBPdRtc+zLM7XGAFCoeOQw3WKg/cQt6E+0tOTNKyPyY01V6kurXUWZez1T5thUlZaWCWGY7yUviRCMFzxU+SgxYBYgAA=="
+  },
+  "tratamiento-facial": {
+    "width": 2000,
+    "height": 2997,
+    "srcs": {
+      "480": "/img/tratamiento-facial-480.webp",
+      "960": "/img/tratamiento-facial-960.webp",
+      "1600": "/img/tratamiento-facial-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAFI2wz/l4Kt8baeMSAA/u1c+i/78pMwK/XhsOE36u3RH+vIOZjarrk1shLZB/WgQUkZD1y7SMn+JT9yIrqhbgAA"
+  },
+  "tratamiento-manicura": {
+    "width": 1980,
+    "height": 3520,
+    "srcs": {
+      "480": "/img/tratamiento-manicura-480.webp",
+      "960": "/img/tratamiento-manicura-960.webp",
+      "1600": "/img/tratamiento-manicura-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABwBACdASoQAB0APu1iqU2ppaOiMAgBMB2JQBOgMYxWt4I+KM/0UdEZ8zx9AAD+6gDCOJMBgJyKHWn4qy9QUrvAzmhLTNuIABqiIu+Xn3tzcsst3lAE9I/FZbUeprCyCj0Gfl8KJkscrsxQLjuwnpplka1WielYkyOHlImN9RrlZkshxHs/MlHTdijRtn7teDocUyErnqyrlGpBCMi/OS/WeyjXGtjsueibCNIEArGemFRcoMmyL+YekAAAAA=="
+  },
+  "tratamiento-maquillaje": {
+    "width": 2000,
+    "height": 2667,
+    "srcs": {
+      "480": "/img/tratamiento-maquillaje-480.webp",
+      "960": "/img/tratamiento-maquillaje-960.webp",
+      "1600": "/img/tratamiento-maquillaje-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZQC2yCPQeUQhllMxMrAA/teNsajGlgR/tugxQb21XK1j56Jhn4a1oCm6nw4LS+QWb32UvcTavPFQjPzYQboEvID/XhLFkgvW4AAA"
+  },
+  "tratamiento-masajes": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tratamiento-masajes-480.webp",
+      "960": "/img/tratamiento-masajes-960.webp",
+      "1600": "/img/tratamiento-masajes-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwBtABRWBOGBQ8ZVUGKtOAAOJFeT7K90xUbLiieg38h4YbPz2TTKOV3YaHnIDXuV1J+LZCY6WYakAlxgPXAB6tf+bhjmL/WctezGRZiLrylZXc39Gi7wkulewGqI/Rgn72yipBdvh5B/bmDeTyqeb54QAAAA=="
+  },
+  "tratamiento-pedicura": {
+    "width": 1693,
+    "height": 2540,
+    "srcs": {
+      "480": "/img/tratamiento-pedicura-480.webp",
+      "960": "/img/tratamiento-pedicura-960.webp",
+      "1600": "/img/tratamiento-pedicura-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoQABgAPu1iqk4ppaQiMAgBMB2JbACdMoR3JoACrHHq6VerKpgA/t1p2zTLHfCdDAH0+PMF+XMVNm2W4p9Saxrw1BJDPtMM7i3TFcpcC3IWN0VXKZj3dofznjMcHsHmvyKMXdQZa4fhCspWHWXmxvu8DqpBDBIq+EDMiv7HxfUGpkBkAAA="
+  },
+  "tratamiento-pestanas": {
+    "width": 2000,
+    "height": 2667,
+    "srcs": {
+      "480": "/img/tratamiento-pestanas-480.webp",
+      "960": "/img/tratamiento-pestanas-960.webp",
+      "1600": "/img/tratamiento-pestanas-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwCdABVTRo9D99AnQoAA/q+bJDb/raNeD/hJ+vNhh9bi/x1cSJM1Sf15q2nthRFZ2SboutVoZvcE8r+ZPkNBqxqLtiTz3Lq/nOpoOSAAAA=="
+  },
+  "tratamiento-semipermanente": {
+    "width": 2000,
+    "height": 3000,
+    "srcs": {
+      "480": "/img/tratamiento-semipermanente-480.webp",
+      "960": "/img/tratamiento-semipermanente-960.webp",
+      "1600": "/img/tratamiento-semipermanente-1600.webp"
+    },
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAlphGU+zTUuHYl0lR9scM4AP7m7mOEkIgk0ojyhtumBcK841on/2nq+lT1TmdfyFHFDpmWx4O4Q7nxtW2+nJUnqqo2Q5DBxh9t6JF+Zpvbmy8gb/PM4R9/8wL3qbSs2lxW/BNl9WqOsph9fo/JJhQo1vnAazapGvwjehPhML5BlPvl78q2jA5ftsqfrgprpZaQAAAA"
+  }
+}
