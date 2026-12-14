@@ -6,7 +6,7 @@ Los nombres de autor y los títulos se leyeron de la página de cada foto con un
 
 | Archivo (`fotos/`) | Hueco | Autor/a | Título en Pexels | URL |
 |---|---|---|---|---|
-| `hero.jpg` | Portada (fondo a pantalla completa) | Alesia Kozik | Scented Candle among Towels | https://www.pexels.com/photo/scented-candle-among-towels-7795820/ |
+| `hero.jpg` | Portada (fondo a pantalla completa) | Aportada por el cliente (hero_merche.png, 1536 × 1024). Parece una imagen generada, no una foto real; TODO: confirmar origen y licencia | — |
 | `espacio-1.jpg` | El centro 1 | Marine Fougère | Serene Spa Interior with Massage Table and Candle | https://www.pexels.com/photo/35884502/ |
 | `espacio-2.jpg` | El centro 2 | aiseleer | Cozy Spa Room Interior Design with Soft Lighting | https://www.pexels.com/photo/36837604/ |
 | `espacio-3.jpg` | El centro 3 | Marine Fougère | Cozy Spa Massage Table with Candle and Decor | https://www.pexels.com/photo/35884499/ |

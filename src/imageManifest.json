@@ -30,14 +30,14 @@
     "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJQBOgCBj0ST7TwHAAP4GKvO/gMmnHfidRLz0puG8JQHtC/OyWDSpbtb7bG8oaC4/Zixu0LqafZmzVxDgGESdQ7MXJulm62WVpzbgAAA="
   },
   "hero": {
-    "width": 2400,
-    "height": 1600,
+    "width": 1536,
+    "height": 1024,
     "srcs": {
       "480": "/img/hero-480.webp",
       "960": "/img/hero-960.webp",
-      "1600": "/img/hero-1600.webp"
+      "1536": "/img/hero-1536.webp"
     },
-    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwAgCdASoQAAsAA4BaJbACdAYsZ29SCjsphiYAAP7V659cjvt8fijL5lcuYbV/Ob7SVFQSUrIGhpg2uA+fx4kwWNkQ4xkbZob2+xwroP9Hm5LKlLU+XB+It769Fvu7lmgtNGbQAAA="
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJZgCdACTiVBSdAAA/F2zicyW67pTotXLOc1ykG/7P29EAj394U/Q54ZBOSJgY/kce5ZzfkEr3Z2i0u0AAA=="
   },
   "producto-aceite-corporal-1": {
     "width": 2000,

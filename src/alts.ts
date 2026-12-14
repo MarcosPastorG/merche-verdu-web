@@ -2,7 +2,7 @@
 // Las fotos actuales son TEMPORALES (ver CREDITS.md): los alt describen lo que se ve y NO afirman que sea el centro de Merche.
 // TODO: al poner fotos reales, reescribir cada alt según lo que se vea. No repetir el mismo texto en dos fotos.
 export const alts = {
-  hero: 'Vela en un frasco ámbar sobre una bandeja de madera, entre toallas y flores secas', // TODO: foto temporal; sustituir por una foto real del centro
+  hero: 'Toalla blanca enrollada, vela encendida y piedras sobre una repisa junto a una ventana en arco, con luz cálida', // TODO: foto temporal; sustituir por una foto real del centro
   // TODO: sustituir por fotos reales del centro
   'espacio-1': 'Camilla de masaje con una toalla enrollada y una vela, en una cabina de spa',
   'espacio-2': 'Sala de tratamientos luminosa con plantas, en un ambiente de spa',
